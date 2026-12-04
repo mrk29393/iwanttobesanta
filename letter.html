@@ -27,6 +27,7 @@
                     alert("편지가 포장되었습니다!");
                     sessionStorage.setItem("letter", letterContent);
                     sessionStorage.setItem("box", "green");
+                    location.href = "queue.html";
                 }
             });
             $("#rbox").on("mouseenter", function() {
@@ -43,6 +44,7 @@
                     alert("편지가 포장되었습니다!");
                     sessionStorage.setItem("letter", letterContent);
                     sessionStorage.setItem("box", "red");
+                    location.href = "queue.html";
                 }
             });
         </script>
