@@ -27,11 +27,16 @@
 }
 #boxA pre, #boxB pre{
     font-size: 16px;
-    background-color: lightgray;
+    background-color: #f8f9fa;
+    border: solid 1px #ccc;
     padding: 5px;
     border-radius: 5px;
 }
-#addAnswer{ /* 위 선택지 입력창과 겹치는 문제 수정 */
-    display: block;
+#nextAnswer,#prevAnswer{ /* 위 선택지 입력창과 겹치는 문제 수정 */
+    display: inline-block;
     margin-top: 10px;
+    border: solid 1px #ccc;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    padding: 4px 10px;
 }

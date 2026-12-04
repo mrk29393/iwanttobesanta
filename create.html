@@ -12,7 +12,10 @@
             <input type="text" id="answer1" placeholder="선택지 A">
             <input type="text" id="answer2" placeholder="선택지 B">
             <br>
-            <input type="button" id="addAnswer" value="Next">
+            <div>
+                <input type="button" id="prevAnswer" value="< 이전">
+                <input type="button" id="nextAnswer" value="다음 >">
+            </div>
             <h4>정답 선택</h4>
             <div id="choice">
                 <div id="boxA">
@@ -37,15 +40,27 @@
                     alert("A로 선택 완료!");
                     $('#Rbox').attr('src', 'image/box/Rbox_happy.png');
                     $('#Gbox').attr('src', 'image/box/Gbox_cry.png');
-                    $('#boxA pre').css("font-weight", "bold");
-                    $('#boxB pre').css("font-weight", "normal");
+                    $('#boxA pre').css({
+                        "font-weight": "bold",
+                        "background-color": "lightgray"
+                    });
+                    $('#boxB pre').css({
+                        "font-weight": "normal",
+                        "background-color": "white"
+                    });
                 } else {
                     correct = "B";
                     alert("B로 선택 완료!");
                     $('#Gbox').attr('src', 'image/box/Gbox_happy.png');
                     $('#Rbox').attr('src', 'image/box/Rbox_cry.png');
-                    $('#boxB pre').css("font-weight", "bold");
-                    $('#boxA pre').css("font-weight", "normal");
+                    $('#boxB pre').css({
+                        "font-weight": "bold",
+                        "background-color": "lightgray"
+                    });
+                    $('#boxA pre').css({
+                        "font-weight": "normal",
+                        "background-color": "white"
+                    });
                 }
                 selected = true;
             });
