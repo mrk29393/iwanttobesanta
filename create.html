@@ -12,15 +12,15 @@
             <input type="text" id="answer1" placeholder="선택지 A">
             <input type="text" id="answer2" placeholder="선택지 B">
             <br>
-            <input type="button" id="addAnswer" value="다음 문제 추가">
+            <input type="button" id="addAnswer" value="Next">
             <h4>정답 선택</h4>
             <div id="choice">
-                <div class="boxA">
+                <div id="boxA">
                 <pre>선택지 A</pre>
                 <img src="image/box/Rbox.png" width="100" height="100" id="Rbox">
                 </div>
 
-                <div class="boxB">
+                <div id="boxB">
                     <pre>선택지 B</pre>
                     <img src="image/box/Gbox.png" width="100" height="100" id="Gbox">
                 </div>
@@ -31,21 +31,21 @@
             let num = 1; /*문제 번호를 저장하는 변수*/
             let selected = false; /*정답 선택 여부를 저장하는 변수*/
             let correct = ""; /*정답 번호를 저장하는 변수*/
-            $('#Rbox, #Gbox').on('click', function() {
-                if($(this).attr('id') === 'Rbox'){
+            $('#boxA, #boxB').on('click', function() {
+                if($(this).attr('id') === 'boxA'){
                     correct = "A";
                     alert("A로 선택 완료!");
-                    $(this).attr('src', 'image/box/Rbox_happy.png');
+                    $('#Rbox').attr('src', 'image/box/Rbox_happy.png');
                     $('#Gbox').attr('src', 'image/box/Gbox_cry.png');
-                    $('#boxA #pre').css("font-weight", "bold");
-                    $('#boxB #pre').css("font-weight", "normal");
+                    $('#boxA pre').css("font-weight", "bold");
+                    $('#boxB pre').css("font-weight", "normal");
                 } else {
                     correct = "B";
                     alert("B로 선택 완료!");
-                    $(this).attr('src', 'image/box/Gbox_happy.png');
+                    $('#Gbox').attr('src', 'image/box/Gbox_happy.png');
                     $('#Rbox').attr('src', 'image/box/Rbox_cry.png');
-                    $('#boxB #pre').css("font-weight", "bold");
-                    $('#boxA #pre').css("font-weight", "normal");
+                    $('#boxB pre').css("font-weight", "bold");
+                    $('#boxA pre').css("font-weight", "normal");
                 }
                 selected = true;
             });
