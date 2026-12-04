@@ -6,8 +6,13 @@
     background-color: red;
     color: white;
 }
+#back{
+    background-color: gray;
+    color: white;
+}
 .btn{
     display: inline-block;
     padding: 10px 20px;
     text-decoration: none;
+    font-size: 16px;
 }

@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="santa.css">
+        <script src=""https://code.jquery.com/jquery-4.1.0.js"></script>
+    </head>
+    <body>
+        <textarea id="letter" rows="10" cols="30" placeholder="편지를 쓰고, 포장할 상자를 골라!"></textarea>
+        <div>
+            <img id="rbox" src="image/box/rBox.png" width="100" height="100">
+            <img id="gbox" src="image/box/rBox.png" width="100" height="100">
+        </div>
+        <a class="btn" href="index.html" id="back">뒤로가기!</a>
+        <script>
+            $("#gbox").on("mouseenter", function() {
+                $(this).src = "image/GBox_happy.png";
+                $("Rbox").src = "image/Rbox_cry.png";
+            });
+            $("#rbox").on("mouseenter", function() {
+                $(this).src = "image/RBox_happy.png";
+                $("Gbox").src = "image/Gbox_cry.png";
+            });
+        </script>
+    </body>
+</html>
