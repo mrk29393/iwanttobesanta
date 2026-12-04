@@ -12,11 +12,22 @@
         <a class="btn" href="index.html" id="back">뒤로가기!</a>
         <script>
             $("#gbox").on("mouseenter", function() {
+                <!-- 마우스 오버에 따른 효과 -->
                 $(this).attr("src", "image/box/gBox_happy.png");
                 $("#rbox").attr("src", "image/box/rBox_cry.png");
             }).on("mouseleave", function() {
                 $(this).attr("src", "image/box/gBox.png");
                 $("#rbox").attr("src", "image/box/rBox.png");
+            }).on("click", function() {
+                <!-- 편지 내용을 session storage에 데이터 저장 -->
+                const letterContent = $("#letter").val();
+                if (letterContent.trim() === "") {
+                    alert("편지를 작성해주세요!");
+                } else {
+                    alert("편지가 포장되었습니다!");
+                    sessionStorage.setItem("letter", letterContent);
+                    sessionStorage.setItem("box", "green");
+                }
             });
             $("#rbox").on("mouseenter", function() {
                 $(this).attr("src", "image/box/rBox_happy.png");
@@ -24,6 +35,15 @@
             }).on("mouseleave", function() {
                 $(this).attr("src", "image/box/rBox.png");
                 $("#gbox").attr("src", "image/box/gBox.png");
+            }).on('click', function() {
+                const letterContent = $("#letter").val();
+                if (letterContent.trim() === "") {
+                    alert("편지를 작성해주세요!");
+                } else {
+                    alert("편지가 포장되었습니다!");
+                    sessionStorage.setItem("letter", letterContent);
+                    sessionStorage.setItem("box", "red");
+                }
             });
         </script>
     </body>
