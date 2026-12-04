@@ -1,16 +1,53 @@
 <html>
     <head>
-
+        <link rel="stylesheet" type="text/css" href="santa.css">
+        <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
     </head>
     <body>
         <h2>친구의 산타 취업을 도와주자!</h2>
         <h6>문제 1</h6>
         <textarea id="question" rows="4" cols="50" placeholder="친구가 맞출 수 있을 만한 문제는?"></textarea>      
         <div id="answer">
+            <br>
             <input type="text" id="answer1" placeholder="선택지 A">
-            <input type="text" id="answer2" placeholder="선택지 B"> 
+            <input type="text" id="answer2" placeholder="선택지 B">
+            <br>
             <input type="button" id="addAnswer" value="다음 문제 추가">
-            <script>
-            </script>     
+            <h6>정답 선택</h6>
+            <div id="choice">
+                <div class="box">
+                <pre>선택지 A</pre>
+                <img src="image/box/Rbox.png" width="100" height="100" id="Rbox">
+                </div>
+
+                <div class="box">
+                    <pre>선택지 B</pre>
+                    <img src="image/box/Gbox.png" width="100" height="100" id="Gbox">
+                </div>
+            </div>
+        </div>
+        <script>
+            let num = 1; /*문제 번호를 저장하는 변수*/
+            $('#Rbox, #Gbox').on('click', function() {
+                if($('#answer1').val().trim() === "" ||
+                $('#answer2').val().trim() === ""||
+                $('#question').val().trim() === ""){ /*사용자가 스페이스만 입력했는지, 공백인지 확인하는 구문*/
+                    alert("모든 필드를 입력해줘!");
+                    return;
+                }
+
+                sessionStorage.setItem("question" +  num, $('#question').val());/*question1의 형식으로 저장(덮어씌움 방지)*/
+                sessionStorage.setItem("answer1_" + num, $('#answer1').val());/*answer1의 형식으로 저장(덮어씌움 방지)*/
+                sessionStorage.setItem("answer2_" + num, $('#answer2').val());
+
+                if($(this).attr('id') === 'Rbox'){
+                    sessionStorage.setItem("correct_" + num, "A"); /*n번 문제의 답 A*/
+                    alert("A로 선택 완료!")
+                } else {
+                    sessionStorage.setItem("correct_" + num, "B");
+                    alert("B로 선택 완료!")
+                }
+            });
+        </script>     
     </body>
 </html>

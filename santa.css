@@ -16,3 +16,12 @@
     text-decoration: none;
     font-size: 16px;
 }
+/*create.html*/
+.box{
+    display: inline-block;
+    text-align: center;
+}
+#addAnswer{ /* 위 선택지 입력창과 겹치는 문제 수정 */
+    display: block;
+    margin-top: 10px;
+}
