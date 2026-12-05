@@ -1,3 +1,8 @@
+let num = 1;
+let selected = false;
+let answer = "";
+let correct = "";
+
 function loadQuestion(){
     $('#questionNum').text("문제 " + num); // 문제 번호 표시
     
