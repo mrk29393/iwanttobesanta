@@ -6,6 +6,9 @@ let answer = "";
 
 let correct = "";
 
+/** 점수 저장 변수 */
+let score = 0;
+
 function loadQuestion(){
     $('#questionNum').text("문제 " + num); // 문제 번호 표시
     
@@ -20,15 +23,25 @@ function loadQuestion(){
 
 loadQuestion();
 
-if(num === 4){
-    alert("시험 종료!")
-    return;
-}
+$('#nextAnswer').on('click', function() {
+    if(selected === false){ // 선택하지 않았을 경우
+        alert("정답을 선택해줘!");
+        return;
+    }
 
-num++;
+    if(num === 4){ // 문제를 모두 풀었을 경우
+        alert("시험 종료!");
+        return;
+    }
 
-loadQuestion();
-selected = false;
+    num++ // 다음 문제로 이동
+    loadQuestion();
+
+    // 초기화
+    selected = false;
+    answer = "";
+    resetBoxes();
+});
 
 // 답안 선택 기능(click 시 이벤트 발생)
 $('#boxA, #boxB').on('click', function(){
