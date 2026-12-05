@@ -30,7 +30,28 @@ $('#resultBtn').on('click', async function(){
         $('#resultArea').css('display', 'block');
         $(this).css('display', 'none');
 
+        showChart();
+
     }catch(error){
         alert("오류 발생!")
     }
 });
+
+
+/** 도넛 차트로 표시 */
+function showChart(){
+    const ctx = document.getElementById('myChart');
+
+    let chart_config = {
+        type: 'doughnut',
+        data: {
+            labels: ['정답', '오답'],
+            datasets: [{
+                data: [score, 4 - score], // 정답, 오답
+                backgroundColor: ['green', 'red']
+            }]
+        }
+    };
+
+    const chart = new Chart(ctx, chart_config);
+}
