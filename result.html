@@ -3,6 +3,7 @@
         <link rel="stylesheet" href="santa.css">
         <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     </head>
     <body>
         <h2>산타 자격시험 결과</h2>
@@ -10,10 +11,16 @@
 
         <!-- 버튼을 누르면 나오는 구간 -->
         <div id="resultArea">
-            <h3 id="result"></h3>
+            <h2 id="result"></h2>
+            <h3 id="score"></h3>
             <h4 id="message"></h4>
-            <h5 id="score"></h5>
+            
             <img id="santa" width="300">
+
+            <!-- chart 캔버스 생성 -->
+            <div id="chartArea">
+                <canvas id="myChart"></canvas>
+            </div>
         </div>
         <script src="result.js"></script>
     </body>

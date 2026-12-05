@@ -45,3 +45,13 @@ h4{
     background-color: #f8f9fa;
     padding: 4px 10px;
 }
+
+#resultArea #santa {
+    float: left;
+    margin-right: 20px;
+}
+
+#chartArea {
+    float: left;
+    width: 300px;
+}
