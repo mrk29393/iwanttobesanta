@@ -16,3 +16,15 @@ function loadQuestion(){
 }
 
 loadQuestion();
+
+// 답안 선택 기능(click 시 이벤트 발생)
+$('#boxA, boxB').on('click', function(){
+    if($(this).attr('id') === 'boxA'){ // 클릭한 객체의 속성(id)가 boxA라면
+        answer = "A";
+        chooseBox('A');
+    } else{
+        answer = "B";
+        chooseBox('B');
+    }
+    selected = true;
+});
