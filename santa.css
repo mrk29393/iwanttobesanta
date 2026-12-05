@@ -11,7 +11,7 @@
     background-color: gray;
     color: white;
 }
-.btn{
+.btn, #resultBtn{
     display: inline-block;
     padding: 10px;
     text-decoration: none;

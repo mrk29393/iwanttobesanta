@@ -31,6 +31,7 @@ $('#nextAnswer').on('click', function() {
 
     if(num === 4){ // 문제를 모두 풀었을 경우
         alert("시험 종료!");
+        location.href = "result.html";
         return;
     }
 
