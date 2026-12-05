@@ -1,0 +1,27 @@
+{
+    "0": {
+        "result": "그냥 할아버지",
+        "message": "산타의 길이란 멀고도 험난하네...",
+        "image": "image/santa/santa_OTL.png"
+    },
+    "1": {
+        "result": "선물상자",
+        "message": "나는 선물을 고르는 센스가 없으니까, 안전하게 보호해줄래!",
+        "image": "image/box/gBox_happy.png"
+    },
+    "2": {
+        "result": "선물상자",
+        "message": "나는 선물을 고르는 센스가 없으니까, 안전하게 보호해줄래!",
+        "image": "image/box/rBox_happy.png"
+    },
+    "3": {
+        "result": "루돌프",
+        "message": "분명 합격했는데, 왜 썰매만 끌게 시키는거지?",
+        "image": "image/santa/driver.png"
+    },
+    "4": {
+        "result": "산타할아버지",
+        "message": "산타 장원급제로 금의환향!",
+        "image": "image/santa/santa.png"
+    }
+}
