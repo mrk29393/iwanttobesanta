@@ -1,6 +1,9 @@
 let num = 1;
+
 let selected = false;
+
 let answer = "";
+
 let correct = "";
 
 function loadQuestion(){
@@ -16,6 +19,16 @@ function loadQuestion(){
 }
 
 loadQuestion();
+
+if(num === 4){
+    alert("시험 종료!")
+    return;
+}
+
+num++;
+
+loadQuestion();
+selected = false;
 
 // 답안 선택 기능(click 시 이벤트 발생)
 $('#boxA, #boxB').on('click', function(){

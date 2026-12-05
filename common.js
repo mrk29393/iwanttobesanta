@@ -1,3 +1,6 @@
+/** 선택한 상자의 경로를 변경
+ * @param {"A" | "B"} x
+ */
 function chooseBox(x){
     if (x === 'A') {
         $('#Rbox').attr('src', 'image/box/Rbox_happy.png');
@@ -24,6 +27,8 @@ function chooseBox(x){
         });
     }
 }
+
+/** 선택지 텍스트의 굵기, 뒷배경, 이미지를 원래대로 초기화 */
 function resetBoxes() {
     $('#boxA pre,#boxB pre').css({
         "font-weight": "normal",
