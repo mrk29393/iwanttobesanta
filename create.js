@@ -25,8 +25,8 @@ $('#boxA, #boxB').on('click', function() {
 $('#nextAnswer').on('click', function() {
 
     // 입력값 검사
-    if($('#answer1').val().trim() === "" ||
-        $('#answer2').val().trim() === "" ||
+    if($('#choice1').val().trim() === "" ||
+        $('#choice2').val().trim() === "" ||
         $('#question').val().trim() === "") {
         alert("모든 필드를 입력해줘!");
         return;
@@ -37,8 +37,8 @@ $('#nextAnswer').on('click', function() {
     }
 
     sessionStorage.setItem("question" +  num, $('#question').val());/*question1의 형식으로 저장(덮어씌움 방지)*/
-    sessionStorage.setItem("answer" + num + "_1", $('#answer1').val());/*answernum_1의 형식으로 저장(덮어씌움 방지)*/
-    sessionStorage.setItem("answer" + num + "_2", $('#answer2').val());
+    sessionStorage.setItem("choice" + num + "_1", $('#choice1').val());/*answernum_1의 형식으로 저장(덮어씌움 방지)*/
+    sessionStorage.setItem("choice" + num + "_2", $('#choice2').val());
     sessionStorage.setItem("correct" + num, correct); /*맞는 답 저장*/
 
     if (num === 4) {
@@ -52,8 +52,8 @@ $('#nextAnswer').on('click', function() {
 
     // 입력값 초기화
     $('#question').val(""); 
-    $('#answer1').val("");
-    $('#answer2').val("");
+    $('#choice1').val("");
+    $('#choice2').val("");
 
     // 정답 선택 초기화
     selected = false;
