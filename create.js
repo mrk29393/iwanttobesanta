@@ -1,12 +1,12 @@
 // 정답 선택
 
-/** 문제 번호 저장 @type {Number} */
+/** 문제 번호 저장 @type {number} */
 let num = 1;
 
 /** 정답 선택여부 저장 @type {number}*/
 let selected = false;
 
-/** 정답 번호 저장 @type {String} */
+/** 정답 번호 저장 @type {string} */
 let correct = "";
 $('#boxA, #boxB').on('click', function() {
     if($(this).attr('id') === 'boxA'){
@@ -37,7 +37,7 @@ $('#nextAnswer').on('click', function() {
     }
 
     sessionStorage.setItem("question" +  num, $('#question').val());/*question1의 형식으로 저장(덮어씌움 방지)*/
-    sessionStorage.setItem("choice" + num + "_1", $('#choice1').val());/*answernum_1의 형식으로 저장(덮어씌움 방지)*/
+    sessionStorage.setItem("choice" + num + "_1", $('#choice1').val());/*choicenum_1의 형식으로 저장(덮어씌움 방지)*/
     sessionStorage.setItem("choice" + num + "_2", $('#choice2').val());
     sessionStorage.setItem("correct" + num, correct); /*맞는 답 저장*/
 
