@@ -14,8 +14,8 @@ function loadQuestion(){
     
     // 문제 불러온 후 화면에 표시
     $('#question').text(sessionStorage.getItem("question" + num));
-    $('#choice1').text(sessionStorage.getItem("answer" + num + "_1"));
-    $('#choice2').text(sessionStorage.getItem("answer" + num + "_2"));
+    $('#choice1').text(sessionStorage.getItem("choice" + num + "_1"));
+    $('#choice2').text(sessionStorage.getItem("choice" + num + "_2"));
 
     // correct1 같은 형식으로 정답 선택지를 불러온 후 correct 변수에 저장
     correct = sessionStorage.getItem("correct" + num);

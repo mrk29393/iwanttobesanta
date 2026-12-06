@@ -30,7 +30,7 @@ $('#resultBtn').on('click', async function(){
         $('#resultArea').css('display', 'block');
         $(this).css('display', 'none');
 
-        showChart();
+        createChart();
 
     }catch(error){
         alert("오류 발생!")
@@ -39,7 +39,7 @@ $('#resultBtn').on('click', async function(){
 
 
 /** 도넛 차트로 표시 */
-function showChart(){
+function createChart(){
     const ctx = document.getElementById('myChart');
 
     let chart_config = {
