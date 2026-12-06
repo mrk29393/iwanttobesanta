@@ -14,10 +14,10 @@
             $("#gbox").on("mouseenter", function() {
                 <!-- 마우스 오버에 따른 효과 -->
                 $(this).attr("src", "image/box/gBox_happy.png");
-                $("#rbox").attr("src", "image/box/rBox_cry.png");
+                $("#rbox").attr("src", "image/box/Rbox_cry.png");
             }).on("mouseleave", function() {
                 $(this).attr("src", "image/box/gBox.png");
-                $("#rbox").attr("src", "image/box/rBox.png");
+                $("#rbox").attr("src", "image/box/Rbox.png");
             }).on("click", function() {
                 <!-- 편지 내용을 session storage에 데이터 저장 -->
                 const letterContent = $("#letter").val();
@@ -31,10 +31,10 @@
                 }
             });
             $("#rbox").on("mouseenter", function() {
-                $(this).attr("src", "image/box/rBox_happy.png");
+                $(this).attr("src", "image/box/Rbox_happy.png");
                 $("#gbox").attr("src", "image/box/gBox_cry.png");
             }).on("mouseleave", function() {
-                $(this).attr("src", "image/box/rBox.png");
+                $(this).attr("src", "image/box/Rbox.png");
                 $("#gbox").attr("src", "image/box/gBox.png");
             }).on('click', function() {
                 const letterContent = $("#letter").val();

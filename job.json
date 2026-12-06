@@ -7,12 +7,12 @@
     "1": {
         "result": "선물상자",
         "message": "나는 선물을 고르는 센스가 없으니까, 안전하게 보호해줄래!",
-        "image": "image/box/gBox_happy.png"
+        "image": "image/box/Gbox_happy.png"
     },
     "2": {
         "result": "선물상자",
         "message": "나는 선물을 고르는 센스가 없으니까, 안전하게 보호해줄래!",
-        "image": "image/box/rBox_happy.png"
+        "image": "image/box/Rbox_happy.png"
     },
     "3": {
         "result": "루돌프",
