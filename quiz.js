@@ -29,14 +29,19 @@ $('#nextAnswer').on('click', function() {
         return;
     }
 
+    if(answer === correct){ // 정답 채점
+        score++;
+    }
+
     if(num === 4){ // 문제를 모두 풀었을 경우
-        
+         sessionStorage.setItem("score", score);
+
         alert("시험 종료!");
         location.href = "result.html";
         return;
     }
 
-    num++ // 다음 문제로 이동
+    num++; // 다음 문제로 이동
     loadQuestion();
 
     // 초기화

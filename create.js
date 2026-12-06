@@ -6,7 +6,7 @@ let num = 1;
 /** 정답 선택여부 저장 @type {number}*/
 let selected = false;
 
-/** 정답 번호 저장 @type {boolean} */
+/** 정답 번호 저장 @type {String} */
 let correct = "";
 $('#boxA, #boxB').on('click', function() {
     if($(this).attr('id') === 'boxA'){
