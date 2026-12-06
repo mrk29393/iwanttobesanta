@@ -18,7 +18,7 @@ function loadQuestion(){
     $('#answer2').text(sessionStorage.getItem("answer" + num + "_2"));
 
     // correct_1 같은 형식으로 정답 선택지를 불러온 후 correct 변수에 저장
-    correct = sessionStorage.getItem("correct_" + num);
+    correct = sessionStorage.getItem("correct" + num);
 }
 
 loadQuestion();

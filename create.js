@@ -39,7 +39,7 @@ $('#nextAnswer').on('click', function() {
     sessionStorage.setItem("question" +  num, $('#question').val());/*question1의 형식으로 저장(덮어씌움 방지)*/
     sessionStorage.setItem("answer" + num + "_1", $('#answer1').val());/*answernum_1의 형식으로 저장(덮어씌움 방지)*/
     sessionStorage.setItem("answer" + num + "_2", $('#answer2').val());
-    sessionStorage.setItem("correct_" + num, correct); /*맞는 답 저장*/
+    sessionStorage.setItem("correct" + num, correct); /*맞는 답 저장*/
 
     if (num === 4) {
         alert("문제 등록 완료!");
